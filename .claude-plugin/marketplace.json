@@ -1,0 +1,14 @@
+{
+  "name": "team-library",
+  "owner": {
+    "name": "Team Library"
+  },
+  "plugins": [
+    {
+      "name": "team-workflows",
+      "source": "./plugins/team-workflows",
+      "description": "個人の判断基準を対話から育て、必要なときだけ手順や記憶を参照します。"
+    }
+  ],
+  "description": "特定のPCや組織の設定を必要としない業務手順の見本。"
+}

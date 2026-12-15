@@ -1,0 +1,8 @@
+{
+  "name": "team-workflows",
+  "version": "0.2.4",
+  "description": "個人の判断基準を対話から育て、必要なときだけ手順や記憶を参照します。",
+  "author": {
+    "name": "Team Library"
+  }
+}

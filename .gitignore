@@ -1,0 +1,15 @@
+# Local files
+.env
+.env.*
+*.log
+*.key
+*.pem
+desktop.ini
+.DS_Store
+.local/
+private/
+node_modules/
+__pycache__/
+Thumbs.db
+personal/
+**/personal/
